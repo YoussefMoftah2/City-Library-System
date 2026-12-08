@@ -43,14 +43,19 @@ namespace City_Library_System.Models
             StringBuilder result = new StringBuilder();//String Builder Is Mutibale If There Modification  StringBuilder Better Than String For Memory
             for (int i = 0; i < Transactions.Count; i++)
             {
-                result.AppendLine(Transactions[i].ToDisplay());
+                result.AppendLine(Transactions[i].ToDisplay());//Delegation:Class BorrowTransaction Responsible For Display The Data Using It's Display Method
             }
             return result.ToString();
         }
 
         public override string ToDisplay()
         {
-            throw new NotImplementedException();
+            return $@"Id:{MembershipId}
+Name:{Name}
+Phone:{Phone}
+Email:{Email ?? "N/A"}
+Joined:{MemebershipDate}
+Borrowes:{Transactions.Count}";
         }
     }
 }
