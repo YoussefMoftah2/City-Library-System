@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace City_Library_System.Models
 {
-    internal class Book : IDisplayable
+    public class Book : IDisplayable
     {
 
         public string ISBN { get; private set; }
