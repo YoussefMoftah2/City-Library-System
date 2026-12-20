@@ -22,7 +22,7 @@ namespace City_Library_System.Models
 
         public string ToDisplay()
         {
-            throw new NotImplementedException();
+            return $"Copy [{CopyId}]-[{Book.Title}]-[{Condition}]-[{Status}]";
         }
 
         public void Borrow(Member member, int loanDays = 14)
